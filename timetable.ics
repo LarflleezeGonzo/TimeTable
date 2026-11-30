@@ -8139,18 +8139,19 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BDDO - Q2 (Building a Data-driven Organization)
+SUMMARY:BDDO - Q2 04:00 PM (Building a Data-driven Organization)
 DTSTART;TZID=Asia/Kolkata:20261201T150000
 DTEND;TZID=Asia/Kolkata:20261201T163000
-UID:0460a11f2aab9ed9735f6045cbb602f0@iimutimetable
+UID:7d0d09e976564a352fa58639fa9f7c20@iimutimetable
 CATEGORIES:BDDO
-DESCRIPTION:Faculty: Prof. Ankur Dang\nCode: BDDO\n\nRaw: BDDO - Q2
+DESCRIPTION:Faculty: Prof. Ankur Dang\nCode: BDDO\n\nRaw: BDDO - Q2 04:00 
+ PM
 LOCATION:CR-7C-15
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BDDO - Q2 (Building a Data-driven Organization) starting in 5 
- minutes
+DESCRIPTION:BDDO - Q2 04:00 PM (Building a Data-driven Organization) start
+ ing in 5 minutes
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
