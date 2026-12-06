@@ -17,7 +17,6 @@ Fetches a timetable from a Google Drive Excel file (.xlsx) and converts it into 
 | `sync_timetable.py` | CLI entry point — loads sources, fetches all terms, merges into one `.ics` |
 | `auth.py` | Google OAuth2 flow; caches token in `token.json` |
 | `sheets.py` | Downloads the Excel file from Google Drive and parses it (Terms I–III) |
-| `term4_parser.py` | Separate grid parser for Term IV (combined GSCM & DEM sheet); used only by sources with `"parser": "term4"` |
 | `ics_generator.py` | Builds the `.ics` bytes from parsed events |
 | `utils.py` | Helpers (spreadsheet ID extraction, year detection, code normalization) |
 | `.env` | Local config: `SHEET_URL` (Term I), `DEFAULT_OUTPUT`, `DEFAULT_TIMEZONE`, `LOCATION` |
@@ -31,9 +30,7 @@ Edit `timetable_sources.json` and append an entry:
 ```
 Commit and push — the next CI run picks it up automatically. No secrets needed (URLs are not sensitive).
 
-Optional per-entry keys:
-- `"parser": "term4"` — use `term4_parser.py` instead of `sheets.py`. Needed for sheets whose month labels carry a year (`Dec'26`), that span New Year, or that list several sections.
-- `"exclude_sections": ["GSCM"]` — (term4 parser only) drop cells tagged with that section, e.g. `CS-S1 (GSCM)`.
+This repo covers Terms I–III only; Term IV lives in a separate repo.
 
 Terms I–III use the original `sheets.py` parser. Don't change `sheets.py`/`utils.py` to fix a newer term; put term-specific handling in a separate module so earlier terms keep parsing exactly as before.
 
